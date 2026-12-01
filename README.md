@@ -8,7 +8,7 @@ MeshChat is a Python-based messaging project designed to enable communication be
 
 ## Features
 
-- Offline communication over supported local connections.
+- Offline communication over supported local connections
 - TCP-based real-time messaging.
 - Multiple client connections.
 - Bluetooth communication (Stage 1).
